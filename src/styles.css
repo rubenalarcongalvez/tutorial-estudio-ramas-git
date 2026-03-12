@@ -1,3 +1,18 @@
-/* You can add global styles to this file, and also import other style files */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+/* sin preflight */
+@import "tailwindcss/utilities.css" layer(utilities);
 
-@import 'tailwindcss';
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+span, p, li {
+  font-size: large;
+  margin: 5px;
+}
+
+li {
+  margin-top: 1rem;
+}
